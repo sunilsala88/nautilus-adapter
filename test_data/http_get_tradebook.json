@@ -1,0 +1,19 @@
+{
+  "s": "ok",
+  "code": 200,
+  "message": "",
+  "tradeBook": [
+    {
+      "id": "23080400115394",
+      "orderNumber": "808058117761",
+      "symbol": "NSE:SBIN-EQ",
+      "tradedQty": 10,
+      "tradePrice": 800.05,
+      "tradeValue": 8000.5,
+      "side": 1,
+      "productType": "INTRADAY",
+      "orderDateTime": "16-Jul-2026 10:15:31",
+      "exchangeOrderNo": "1100000017861230"
+    }
+  ]
+}

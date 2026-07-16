@@ -1,0 +1,37 @@
+{
+  "s": "ok",
+  "code": 200,
+  "message": "",
+  "d": {
+    "NSE:SBIN-EQ": {
+      "totalbuyqty": 152000,
+      "totalsellqty": 143500,
+      "bids": [
+        { "price": 800.4, "volume": 1200, "ord": 8 },
+        { "price": 800.35, "volume": 950, "ord": 5 }
+      ],
+      "ask": [
+        { "price": 800.55, "volume": 1100, "ord": 6 },
+        { "price": 800.6, "volume": 800, "ord": 4 }
+      ],
+      "o": 796.9,
+      "h": 803.1,
+      "l": 794.25,
+      "c": 796.4,
+      "chp": 0.51,
+      "ch": 4.05,
+      "ltq": 25,
+      "ltt": 1721107800,
+      "ltp": 800.45,
+      "v": 12345678,
+      "atp": 799.1,
+      "lower_ckt": 716.8,
+      "upper_ckt": 876.0,
+      "expiry": "",
+      "oi": 0,
+      "oiflag": false,
+      "pdoi": 0,
+      "oipercent": 0
+    }
+  }
+}

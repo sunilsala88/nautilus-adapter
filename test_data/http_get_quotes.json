@@ -1,0 +1,30 @@
+{
+  "s": "ok",
+  "code": 200,
+  "message": "",
+  "d": [
+    {
+      "n": "NSE:SBIN-EQ",
+      "s": "ok",
+      "v": {
+        "ask": 800.55,
+        "bid": 800.4,
+        "ch": 4.05,
+        "chp": 0.51,
+        "description": "STATE BANK OF INDIA",
+        "exchange": "NSE",
+        "fyToken": "10100000003045",
+        "high_price": 803.1,
+        "low_price": 794.25,
+        "lp": 800.45,
+        "open_price": 796.9,
+        "prev_close_price": 796.4,
+        "short_name": "SBIN-EQ",
+        "spread": 0.15,
+        "symbol": "NSE:SBIN-EQ",
+        "tt": 1721107800,
+        "volume": 12345678
+      }
+    }
+  ]
+}

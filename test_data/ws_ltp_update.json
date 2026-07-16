@@ -1,0 +1,19 @@
+{
+  "type": "sf",
+  "symbol": "NSE:SBIN-EQ",
+  "ltp": 800.5,
+  "bid_price": 800.4,
+  "ask_price": 800.55,
+  "bid_size": 1200,
+  "ask_size": 1100,
+  "vol_traded_today": 12345678,
+  "last_traded_time": 1721107800,
+  "exch_feed_time": 1721107800,
+  "avg_trade_price": 799.1,
+  "low_price": 794.25,
+  "high_price": 803.1,
+  "open_price": 796.9,
+  "prev_close_price": 796.4,
+  "ch": 4.1,
+  "chp": 0.51
+}

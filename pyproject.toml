@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nautilus-fyers"
+version = "0.1.0"
+description = "Fyers (Indian broker) adapter for NautilusTrader — REST + WebSocket bridge for NSE/BSE live data and execution"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Sunil Sala" }]
+keywords = ["trading", "nautilus", "fyers", "nse", "bse", "algotrading"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = ["certifi"]
+
+[project.optional-dependencies]
+live = ["websockets>=12"]
+nautilus = ["nautilus_trader>=1.200"]
+dev = ["pytest>=8", "pytest-asyncio>=0.24", "build>=1.2", "twine>=5"]
+
+[project.urls]
+Homepage = "https://github.com/sunilsala/nautilus-fyers"
+Issues = "https://github.com/sunilsala/nautilus-fyers/issues"
+
+[tool.setuptools.packages.find]
+include = ["nautilus_fyers*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

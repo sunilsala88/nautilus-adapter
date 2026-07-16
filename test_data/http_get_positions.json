@@ -1,0 +1,29 @@
+{
+  "s": "ok",
+  "code": 200,
+  "message": "",
+  "netPositions": [
+    {
+      "symbol": "NSE:SBIN-EQ",
+      "id": "NSE:SBIN-EQ-INTRADAY",
+      "netQty": 10,
+      "netAvg": 795.2,
+      "buyQty": 10,
+      "buyAvg": 795.2,
+      "sellQty": 0,
+      "sellAvg": 0,
+      "realized_profit": 0,
+      "unrealized_profit": 52.5,
+      "productType": "INTRADAY",
+      "side": 1,
+      "ltp": 800.45
+    }
+  ],
+  "overall": {
+    "count_total": 1,
+    "count_open": 1,
+    "pl_total": 52.5,
+    "pl_realized": 0,
+    "pl_unrealized": 52.5
+  }
+}

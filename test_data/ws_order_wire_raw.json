@@ -1,0 +1,20 @@
+{
+  "s": "ok",
+  "orders": {
+    "id": "808058117761",
+    "org_ord_status": 2,
+    "symbol": "NSE:SBIN-EQ",
+    "qty": 10,
+    "qty_remaining": 0,
+    "qty_filled": 10,
+    "tran_side": 1,
+    "ord_type": 2,
+    "price_limit": 0,
+    "price_stop": 0,
+    "product_type": "INTRADAY",
+    "price_traded": 800.05,
+    "time_oms": "16-Jul-2026 10:15:31",
+    "ordertag": "NAUTILUS-001",
+    "oms_msg": ""
+  }
+}

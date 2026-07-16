@@ -1,0 +1,11 @@
+{
+  "s": "ok",
+  "positions": {
+    "symbol": "NSE:SBIN-EQ",
+    "netQty": 10,
+    "netAvg": 795.2,
+    "realized_profit": 0,
+    "unrealized_profit": 52.5,
+    "productType": "INTRADAY"
+  }
+}

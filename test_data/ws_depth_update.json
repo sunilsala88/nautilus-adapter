@@ -1,0 +1,13 @@
+{
+  "type": "dp",
+  "symbol": "NSE:SBIN-EQ",
+  "timestamp": 1721107801,
+  "bids": [
+    { "price": 800.4, "volume": 1200, "ord": 8 },
+    { "price": 800.35, "volume": 950, "ord": 5 }
+  ],
+  "ask": [
+    { "price": 800.55, "volume": 1100, "ord": 6 },
+    { "price": 800.6, "volume": 800, "ord": 4 }
+  ]
+}

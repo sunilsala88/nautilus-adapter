@@ -1,0 +1,22 @@
+# Credentials — never commit these
+access.txt
+*.token
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+
+# Rust
+crates/**/target/
+Cargo.lock
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

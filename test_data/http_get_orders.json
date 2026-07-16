@@ -1,0 +1,45 @@
+{
+  "s": "ok",
+  "code": 200,
+  "message": "",
+  "orderBook": [
+    {
+      "id": "808058117761",
+      "exchOrdId": "1100000017861230",
+      "symbol": "NSE:SBIN-EQ",
+      "qty": 10,
+      "remainingQuantity": 0,
+      "filledQty": 10,
+      "status": 2,
+      "side": 1,
+      "type": 2,
+      "limitPrice": 0,
+      "stopPrice": 0,
+      "productType": "INTRADAY",
+      "tradedPrice": 800.05,
+      "orderValidity": "DAY",
+      "orderDateTime": "16-Jul-2026 10:15:31",
+      "orderTag": "NAUTILUS-001",
+      "message": ""
+    },
+    {
+      "id": "808058117762",
+      "exchOrdId": "1100000017861231",
+      "symbol": "NSE:RELIANCE-EQ",
+      "qty": 5,
+      "remainingQuantity": 5,
+      "filledQty": 0,
+      "status": 6,
+      "side": -1,
+      "type": 1,
+      "limitPrice": 3050.0,
+      "stopPrice": 0,
+      "productType": "CNC",
+      "tradedPrice": 0,
+      "orderValidity": "DAY",
+      "orderDateTime": "16-Jul-2026 10:18:02",
+      "orderTag": "NAUTILUS-002",
+      "message": ""
+    }
+  ]
+}
